@@ -1,0 +1,14 @@
+{
+  "changelogs": [
+    {
+      "version": "1.0.0",
+      "date": "14-12-2026",
+      "changes": [
+        "Initial release",
+        "Login/Register added",
+        "Installation",
+        "News feed integration"
+      ]
+    }
+  ]
+}
